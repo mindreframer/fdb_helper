@@ -1,0 +1,33 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.pub/
+build/
+pubspec.lock
+
+# Flutter generated plugin registrants in consuming apps
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Android / Gradle
+.gradle/
+local.properties
+
+# iOS / macOS CocoaPods
+Pods/
+*.xcworkspace
+Flutter/ephemeral/
+Flutter/Generated.xcconfig
+Flutter/flutter_export_environment.sh
+
+# Logs and coverage
+*.log
+coverage/
